@@ -1,0 +1,9 @@
+version: '3.8'
+services:
+  scraper:
+    build: .
+    extra_hosts:
+      - "host.docker.internal:host-gateway" # This is the magic line for Linux
+    env_file:
+      - .env
+    restart: always
